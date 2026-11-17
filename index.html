@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joulukalenteri</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="lumi" class="lumi"></div>
+
+  <header>
+    <h1>Joulukalenteri</h1>
+    <p id="tila" class="tila"></p>
+  </header>
+
+  <main>
+    <div id="puu" class="puu"></div>
+    <div class="runko"></div>
+    <div id="lahjat" class="rivi lahjat"></div>
+  </main>
+
+  <footer>
+    <p>Luukun voi avata vain sen päivänä tai sen jälkeen.</p>
+    <details>
+      <summary>Testitila</summary>
+      <select id="testi">
+        <option value="oikea">Oikea päivämäärä</option>
+        <option value="0">Ennen joulukuuta</option>
+      </select>
+      <button id="nollaa" type="button">Nollaa avatut</button>
+    </details>
+  </footer>
+
+  <div id="tausta" class="tausta">
+    <div class="kortti">
+      <div id="kortti-emoji" class="kortti-emoji"></div>
+      <p id="kortti-numero" class="kortti-numero"></p>
+      <h2 id="kortti-otsikko"></h2>
+      <p id="kortti-teksti" class="kortti-teksti"></p>
+      <button id="sulje" type="button">Sulje</button>
+    </div>
+  </div>
+
+  <div id="ilmoitus" class="ilmoitus"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

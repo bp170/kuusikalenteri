@@ -1,0 +1,312 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --koko: clamp(42px, 11.5vw, 60px);
+  --vali: 8px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 12px 40px;
+  background: linear-gradient(#0b1630, #1b2d5a);
+  color: #f3f7ff;
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+header,
+main,
+footer {
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-family: "Mountains of Christmas", Georgia, serif;
+  font-size: clamp(2rem, 8vw, 3.2rem);
+  line-height: 1.1;
+}
+
+.tila {
+  max-width: 34ch;
+  margin: 0 auto 22px;
+  color: #9db3d6;
+}
+
+.lumi {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.lumi span {
+  position: absolute;
+  top: -24px;
+  color: #ffffff;
+  opacity: 0.7;
+  animation: sataa linear infinite;
+}
+
+@keyframes sataa {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+.puu {
+  position: relative;
+  width: max-content;
+  margin: 0 auto;
+  padding: 6px 0 30px;
+}
+
+.puu::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  bottom: 0;
+  left: calc(var(--koko) * -0.4);
+  right: calc(var(--koko) * -0.4);
+  background: linear-gradient(#2f9560, #175c3a);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.rivi {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: var(--vali);
+  margin-bottom: var(--vali);
+}
+
+.runko {
+  width: calc(var(--koko) * 0.7);
+  height: 20px;
+  margin: -2px auto 0;
+  background: #7a4b2a;
+  border-radius: 0 0 4px 4px;
+}
+
+.lahjat {
+  margin-top: -8px;
+}
+
+.luukku {
+  width: var(--koko);
+  height: var(--koko);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: #ffffff;
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: calc(var(--koko) * 0.38);
+  font-weight: 800;
+  cursor: pointer;
+  background-image: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.6) 0, rgba(255, 255, 255, 0.6) 11%, transparent 12%);
+  box-shadow: inset -4px -6px 10px rgba(0, 0, 0, 0.3), 0 3px 6px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s;
+}
+
+.vari0 { background-color: #d62839; }
+.vari1 { background-color: #2a6fdb; }
+.vari2 { background-color: #8e44ad; }
+.vari3 { background-color: #e67e22; }
+.vari4 { background-color: #12929a; }
+.vari5 { background-color: #c2185b; }
+
+.lahja {
+  border-radius: 6px;
+  background-image: linear-gradient(90deg, transparent 43%, #ffe27a 43%, #ffe27a 57%, transparent 57%);
+}
+
+.tahti {
+  width: calc(var(--koko) * 1.3);
+  height: calc(var(--koko) * 1.3);
+  padding-top: 8px;
+  border-radius: 0;
+  background-color: #f2b21c;
+  background-image: none;
+  box-shadow: none;
+  color: #5b3a00;
+  clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.avattu {
+  background-color: #f0a81c;
+  color: #5b3a00;
+  font-size: calc(var(--koko) * 0.5);
+}
+
+.lukittu {
+  filter: grayscale(0.9) brightness(0.7);
+  cursor: not-allowed;
+}
+
+.luukku:hover:not(.lukittu) {
+  transform: scale(1.12) rotate(-5deg);
+}
+
+.luukku:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.tanaan {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+  animation: hehku 1.6s ease-in-out infinite;
+}
+
+.tahti.tanaan {
+  outline: none;
+  animation: tahtihehku 1.4s ease-in-out infinite;
+}
+
+@keyframes hehku {
+  0%, 100% { box-shadow: 0 0 14px 4px #ffe27a; }
+  50% { box-shadow: 0 0 30px 12px #ffe27a; }
+}
+
+@keyframes tahtihehku {
+  50% { filter: brightness(1.6); }
+}
+
+.ravistus {
+  animation: heilu 0.4s;
+}
+
+@keyframes heilu {
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.tausta {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  align-items: center;
+  justify-content: center;
+  background: rgba(5, 10, 30, 0.7);
+}
+
+.tausta.nakyvissa {
+  display: flex;
+}
+
+.kortti {
+  width: min(92vw, 400px);
+  padding: 26px 24px 22px;
+  border-radius: 22px;
+  background: #16254a;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  animation: ilmesty 0.25s ease-out;
+}
+
+@keyframes ilmesty {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+}
+
+.kortti-emoji {
+  font-size: 3.2rem;
+  line-height: 1;
+}
+
+.kortti-numero {
+  margin: 4px 0 0;
+  color: #9db3d6;
+  font-size: 0.9rem;
+}
+
+.kortti h2 {
+  margin: 6px 0 10px;
+  font-family: "Mountains of Christmas", Georgia, serif;
+  font-size: 1.8rem;
+  line-height: 1.15;
+}
+
+.kortti-teksti {
+  margin: 0 0 18px;
+  text-align: left;
+}
+
+.kortti button {
+  padding: 10px 26px;
+  border: 0;
+  border-radius: 999px;
+  background: #d62839;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.ilmoitus {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 20;
+  max-width: 90vw;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #16254a;
+  color: #f3f7ff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 30px);
+  transition: 0.3s;
+}
+
+.ilmoitus.nakyvissa {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+footer {
+  margin-top: 28px;
+  color: #9db3d6;
+  font-size: 0.9rem;
+}
+
+details {
+  max-width: 340px;
+  margin: 10px auto 0;
+}
+
+summary {
+  cursor: pointer;
+}
+
+select,
+footer button {
+  margin: 8px 4px 0;
+  padding: 6px 10px;
+  border: 1px solid #9db3d6;
+  border-radius: 10px;
+  background: #16254a;
+  color: #f3f7ff;
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lumi {
+    display: none;
+  }
+
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

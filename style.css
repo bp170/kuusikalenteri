@@ -141,7 +141,6 @@ h1 {
 .avattu {
   background-color: #f0a81c;
   color: #5b3a00;
-  font-size: calc(var(--koko) * 0.5);
 }
 
 .lukittu {
@@ -215,11 +214,6 @@ h1 {
     transform: scale(0.85);
     opacity: 0;
   }
-}
-
-.kortti-emoji {
-  font-size: 3.2rem;
-  line-height: 1;
 }
 
 .kortti-numero {

@@ -1,123 +1,99 @@
 const sisalto = [
   {
-    emoji: "🎓",
-    otsikko: "Pilko isot tehtävät",
-    teksti: "Valitse yksi iso kurssityö ja pilko se kolmeen osaan. Tee ensimmäinen osa tänään."
+    otsikko: "Ensimmäinen tekstiviesti",
+    teksti: "Maailman ensimmäinen tekstiviesti (SMS) lähetettiin 3. joulukuuta 1992 Britanniassa, kun insinööri Neil Papworth lähetti tietokoneelta matkapuhelimeen viestin Merry Christmas."
   },
   {
-    emoji: "🍚",
-    otsikko: "Riisipuuro",
-    teksti: "1 dl puuroriisiä, 4 dl maitoa, 1 dl vettä ja ripaus suolaa. Keitä miedolla lämmöllä noin 40 minuuttia ja sekoita välillä. Kaurajuomalla saat kasvisversion."
+    otsikko: "Riisipuuro ja manteli",
+    teksti: "Monessa suomalaiskodissa jouluaatto alkaa riisipuurolla. Perinteen mukaan puuroon piilotettu manteli tuo löytäjälle onnea."
   },
   {
-    emoji: "🧩",
-    otsikko: "Arvoitus",
-    teksti: "Mikä menee rikki, kun sen sanoo ääneen? Vastaus: hiljaisuus."
+    otsikko: "Rudolf syntyi mainoskampanjasta",
+    teksti: "Montgomery Wardin mainostekstittäjä Robert L. May loi Rudolf-poron vuonna 1939. Tavaratalo jakoi hänen tarinavihkoaan lapsiasiakkaille joululahjana."
   },
   {
-    emoji: "💻",
-    otsikko: "Koodarin vitsi",
-    teksti: "Miksi ohjelmoija sekoittaa joulun ja halloweenin? Koska Oct 31 on sama kuin Dec 25. Oktaaliluku 31 on kymmenjärjestelmässä 25."
+    otsikko: "Huntley & Palmersin hedelmäkakku",
+    teksti: "Tutkijat löysivät vuonna 2017 Robert Falcon Scottin retkikunnan n.1910 jäljiltä 106 vuotta vanhan Huntley & Palmersin hedelmäkakun, joka oli säilynyt pakkasessa lähes koskemattomana."
   },
   {
-    emoji: "💌",
-    otsikko: "Kuulumiset",
-    teksti: "Lähetä viesti jollekulle, jonka kanssa et ole puhunut pitkään aikaan."
+    otsikko: "Joulupukki on vuohi",
+    teksti: "Joulupukki tarkoittaa kirjaimellisesti joulun pukkia: pukki on urospuolinen vuohi. Nuuttipukit kiersivät taloissa Nuutinpäivänä 13. tammikuuta pyytämässä ruokaa ja juomaa; nykyinen lahjoja jakava hahmo yhdistyi myöhemmin Pyhän Nikolauksen perinteeseen."
   },
   {
-    emoji: "🇫🇮",
-    otsikko: "Itsenäisyyspäivä",
-    teksti: "Suomi viettää tänään itsenäisyyspäivää. Perinteen mukaan ikkunaan sytytetään kaksi kynttilää."
+    otsikko: "Itsenäisyyspäivän kynttilät",
+    teksti: "Eduskunta hyväksyi Suomen itsenäisyysjulistuksen 6.12.1917."
   },
   {
-    emoji: "🤸",
-    otsikko: "Liiku hetki",
-    teksti: "Nouse ylös ja venyttele kaksi minuuttia. Kierrä hartioita ja kaulaa."
+    otsikko: "Ensimmäinen joulukortti",
+    teksti: "Henry Cole tilasi ensimmäisen kaupallisen joulukortin Lontoossa vuonna 1843. John Callcott Horsleyn kuvittamaa korttia painettiin tuhat kappaletta, ja niitä myytiin shillingillä."
   },
   {
-    emoji: "🎨",
-    otsikko: "Piirrä",
-    teksti: "Piirrä minuutissa lumiukko, jolla on ammatti. Esimerkiksi kokki, sukeltaja tai data-analyytikko."
+    otsikko: "13 peikkoa",
+    teksti: "Islannissa joululahjoja tuo 13 peikkoa: Islantilaisen kansanperinteen Jólasveinar-hahmot saapuvat vuorilta yksi kerrallaan 13 joulua edeltävänä yönä ja jättävät kilteille lapsille lahjan kenkään ja tuhmille lapsille mädän perunan."
   },
   {
-    emoji: "🧠",
-    otsikko: "Tiesitkö?",
-    teksti: "Suomalaisen perinteen mukaan Joulupukki asuu Korvatunturilla."
+    otsikko: "Maailman korkein joulukuusi",
+    teksti: "Maailman korkein leikattu joulukuusi oli yli 67-metrinen: Guinnessin ennätysten kirjan mukaan korkein pystytetty luonnonkuusi oli 67,36 metriä korkea douglaskuusi Seattlessa vuonna 1950."
   },
   {
-    emoji: "🍪",
-    otsikko: "Piparkakut",
-    teksti: "Leivo piparkakkuja tai osta valmiita ja ota ne mukaan kouluun jaettavaksi."
+    otsikko: "Joulukuusi Britanniaan",
+    teksti: "Kuningatar Charlotten ansioksi luetaan joulukuusen tuominen Britannian hoviin 1700-luvun lopulla. Silloin koristeltiin marjakuusi; nykyinen kuusiperinne yleistyi prinssi Albertin aikana 1840-luvulla."
   },
   {
-    emoji: "📵",
-    otsikko: "Puhelin pois",
-    teksti: "Pidä puhelin 30 minuuttia poissa näkyviltä. Lue, kävele tai tee jotain käsilläsi."
+    otsikko: "Sähkövalot kuuseen",
+    teksti: "Edward Johnson sytytti ensimmäiset sähköiset joulukuusen valot New Yorkissa vuonna 1882. Hän oli Thomas Edisonin työtoveri."
   },
   {
-    emoji: "🧮",
-    otsikko: "Laskutehtävä",
-    teksti: "Kuusi maksaa 45 €. Kaupassa on 20 % alennus ja kassalla vielä 10 % alennus. Onko kokonaisalennus 30 %? Ei ole, se on 28 %, koska toinen alennus lasketaan jo alennetusta hinnasta. Loppuhinta on 32,40 €."
+    otsikko: "Santa Claus rally",
+    teksti: "Santa Claus rallyksi kutsutaan osakemarkkinoiden historiallista taipumusta nousta vuoden viitenä viimeisenä ja uuden vuoden kahtena ensimmäisenä pörssipäivänä. Ilmiö ei toistu varmasti joka vuosi."
   },
   {
-    emoji: "🌌",
-    otsikko: "Ulos taivaan alle",
-    teksti: "Mene ulos pimeän aikaan ja katso taivasta pari minuuttia."
+    otsikko: "Lucian päivä",
+    teksti: "Lucian päivää vietetään 13. joulukuuta. Ruotsista Suomeen levinnyt kynttiläkruunuperinne tunnettiin jo vuonna 1898."
   },
   {
-    emoji: "⏱️",
-    otsikko: "Pomodoro",
-    teksti: "Opiskele 25 minuuttia keskeytyksettä ja pidä sitten 5 minuutin tauko. Toista neljä kertaa."
+    otsikko: "Punainen joulupukki",
+    teksti: "Punapukuinen joulupukki esiintyi jo ennen Coca-Cola-mainoksia. Kuvittaja Haddon Sundblomin vuonna 1931 alkaneet joulupukki-kuvat auttoivat vakiinnuttamaan nykyisen hyväntuulisen hahmon."
   },
   {
-    emoji: "🎵",
-    otsikko: "Soittolista",
-    teksti: "Tee kolmen kappaleen soittolista ja jaa se kaverille."
+    otsikko: "Ensimmäiset lasiset kuusenkoristeet",
+    teksti: "Saksalainen lasinpuhaltaja Hans Greiner valmisti ensimmäiset lasiset kuusenkoristeet Lauschan kaupungissa vuonna 1847, koska hänellä ei ollut varaa koristella kuusta aidoilla omenoilla ja pähkinöillä."
   },
   {
-    emoji: "🧦",
-    otsikko: "Rauhoitu",
-    teksti: "Laita villasukat jalkaan ja juo jotain lämmintä. Se on tämän päivän ainoa tehtävä."
+    otsikko: "Jingle Bells avaruudessa",
+    teksti: "Gemini 6 -aluksen miehistö soitti Jingle Bellsin huuliharpulla ja kulkusilla joulukuussa 1965. NASA kertoo soittimien olleen ensimmäiset avaruudessa soitetut instrumentit."
   },
   {
-    emoji: "💡",
-    otsikko: "Koodihaaste",
-    teksti: "Kirjoita selaimen konsoliin: for (let i = 1; i <= 24; i++) { console.log('Luukku ' + i); } Muuta tekstiä ja katso, mitä tapahtuu."
+    otsikko: "Code freeze",
+    teksti: "Code freeze on ajanjakso, jolloin ohjelmiston julkaisuhaaraan ei hyväksytä uusia muutoksia. Jotkin tiimit ajoittavat sen joulupyhiin, jotta ylläpidettäviä muutoksia olisi vähemmän."
   },
   {
-    emoji: "🕯️",
-    otsikko: "Hiljainen hetki",
-    teksti: "Sytytä kynttilä turvallisesti ja istu viisi minuuttia ilman puhelinta ja tietokonetta."
+    otsikko: "Joulurauha 1914",
+    teksti: "Ensimmäisen maailmansodan joulurauha 1914: Länsirintamalla saksalaiset ja brittiläiset sotilaat lopettivat taistelut oma-aloitteisesti jouluaattona, lauloivat joululauluja, vaihtoivat lahjoja ja pelasivat jalkapalloa."
   },
   {
-    emoji: "🥕",
-    otsikko: "Jääkaappikeitto",
-    teksti: "Keitä jääkaapin vihanneksista keitto. Se vähentää ruokahävikkiä ja säästää rahaa."
+    otsikko: "Pähkinänsärkijän ensi-ilta",
+    teksti: "Tšaikovskin Pähkinänsärkijä-baletin kantaesitys oli Pietarin Mariinski-teatterissa 18. joulukuuta 1892. Venäjän silloisen juliaanisen kalenterin mukaan päivä oli 6. joulukuuta."
   },
   {
-    emoji: "🌍",
-    otsikko: "Valon juhla",
-    teksti: "Vuoden pimeimpänä aikana monissa kulttuureissa juhlitaan valoa kynttilöillä ja lyhdyillä."
+    otsikko: "Joulupukin lentolupa",
+    teksti: "Yhdysvaltain kauppaministeriön ilmailuosasto myönsi joulupukille virallisen lentolupakirjan ja ilmailukarttoja joulukuussa 1927."
   },
   {
-    emoji: "💬",
-    otsikko: "Kiitos",
-    teksti: "Kirjoita lyhyt kiitos opettajalle, ryhmäläiselle tai ystävälle."
+    otsikko: "Vuoden lyhyin päivä",
+    teksti: "Talvipäivänseisaus osuu 21. tai 22. joulukuuta. Suomessa päivä on silloin vuoden lyhyimmillään, ja se alkaa sen jälkeen taas pidentyä."
   },
   {
-    emoji: "😴",
-    otsikko: "Nuku",
-    teksti: "Nuku tänä yönä riittävästi. Uni auttaa muistamaan ja jaksamaan."
+    otsikko: "Joulupukin posti",
+    teksti: "Joulupukin Pääposti toimii Napapiirillä Rovaniemellä. Sinne saapuu kirjeitä joulupukille eri puolilta maailmaa."
   },
   {
-    emoji: "🎲",
-    otsikko: "Peli-ilta",
-    teksti: "Pelaa kavereiden kanssa lautapeliä, korttipeliä tai tietovisaa."
+    otsikko: "Jouluaaton sauna",
+    teksti: "Joulusauna on suomalainen joulun perinne."
   },
   {
-    emoji: "⭐",
     otsikko: "Hyvää joulua",
-    teksti: "Kaikki luukut on avattu. Hyvää joulua ja hyvää uutta vuotta."
+    teksti: "Turun joulurauhan julistus on radioitu vuodesta 1935. Julistus jäi väliin vuonna 1917 ja 1939. Rauhallista joulua ja hyvää uutta vuotta!"
   }
 ];
 
@@ -250,10 +226,9 @@ function paivita() {
 
     if (onAvattu(numero)) {
       luokka += " avattu";
-      nappi.textContent = sisalto[numero - 1].emoji;
-    } else {
-      nappi.textContent = numero;
     }
+
+    nappi.textContent = numero;
 
     if (numero === tanaan) {
       luokka += " tanaan";
@@ -287,7 +262,6 @@ function ravista(nappi) {
 function naytaKortti(numero) {
   const luukku = sisalto[numero - 1];
 
-  document.getElementById("kortti-emoji").textContent = luukku.emoji;
   document.getElementById("kortti-numero").textContent = "Luukku " + numero + " / 24";
   document.getElementById("kortti-otsikko").textContent = luukku.otsikko;
   document.getElementById("kortti-teksti").textContent = luukku.teksti;

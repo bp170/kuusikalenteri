@@ -1,3 +1,4 @@
+// // Luukkujen sisällöt:
 const sisalto = [
   {
     otsikko: "Ensimmäinen tekstiviesti",
@@ -96,7 +97,7 @@ const sisalto = [
     teksti: "Turun joulurauhan julistus on radioitu vuodesta 1935. Julistus jäi väliin vuonna 1917 ja 1939. Rauhallista joulua ja hyvää uutta vuotta!"
   }
 ];
-
+//// Kuusen rivit ylhäältä alas.
 const puunRivit = [
   [24],
   [7, 14],
@@ -142,7 +143,7 @@ function haeTyyppi(numero) {
 
   return "pallo";
 }
-
+// Kertoo, onko luukku jo avattu
 function onAvattu(numero) {
   return avatut.includes(numero);
 }
